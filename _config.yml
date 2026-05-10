@@ -1,0 +1,11 @@
+title: Whisper Files
+description: Privacy policy and support for Whisper Files — a detective puzzle game.
+theme: jekyll-theme-minimal
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
+  - .gitignore
